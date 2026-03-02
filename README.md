@@ -1,0 +1,2 @@
+# JAVASCRIPT_SMIT_BATCH_18_CLASS_43_Callback-Call_-Bind_Apply-_Closures_-_Promies
+This class covers advanced JavaScript concepts including callbacks, call, bind, apply methods, closures, and promises. Students learn how functions interact, control execution context, handle asynchronous operations, and manage scope effectively. These concepts help build dynamic, scalable, and professional JavaScript applications.
